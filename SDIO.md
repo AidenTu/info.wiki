@@ -103,6 +103,7 @@ $ sdio tx 20 1
 
 | 模块 | 转接头 | 厂家 | 结果 |
 |:---:|:---:|:---:|:---:|
-| FPGA | 有 | 君正 | $\color{green}{OK} $ |
+| FPGA | 有 | Ingenic | $\color{green}{OK} $ |
 | EVB | 无 | Fullhan | $\color{green}{OK} $ |
-| EVB | 有 | 君正 | $\color{red}{Fail} $ |
+| EVB | 有 | Ingenic | $\color{red}{Fail} $ |
+| EVB | 有 | Goke | $\color{red}{国科console没显示(可能没识别到,也有可能日志没打印)} $<br>$\color{red}{准备从wise端看log} $ |
