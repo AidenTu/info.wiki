@@ -21,6 +21,6 @@
 |--------------|---------------------------------|-----------------------------|---------------------------|---------------------------------|
 |              |wapi mode wlan0 2                | wapi mode wlan0 2           | wapi pmf wlan0 2          |ifup wlan1                       |
 |              |wapi psk wlan0 00000000 0        | wapi psk wlan0 12345678 3   | wapi psk wlan0 12345678 4 | wapi mode wlan1 3               |          
-|              |wapi essid wlan0 VelaOS 1        | wapi essid wlan0 VelaOS 1   | wapi essid wlan0 VelaOS 1 |    wapi freq wlan1 6 1          |
-|              |renew wlan0                      | renew wlan0                 | renew wlan0               |  wapi psk wlan1 12345678 3      |
-|              |                                 |                             |                           |  wapi essid wlan1 Jesse_VelaOs 1|
+|              |wapi essid wlan0 VelaOS 1        | wapi essid wlan0 VelaOS 1   | wapi essid wlan0 VelaOS 1 | wapi freq wlan1 6 1             |
+|              |renew wlan0                      | renew wlan0                 | renew wlan0               | wapi psk wlan1 12345678 3       |
+|              |                                 |                             |                           | wapi essid wlan1 Jesse_VelaOs 1 |
