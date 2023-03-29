@@ -8,15 +8,6 @@
 
 
 
-| Step | Flash CMD |                                  |
-| :---: | --- |---                                    |
-| 1. | /opt/nds32le-elf-mculib-v5/bin/riscv32-elf-gdb |
-| 2. | target remote 10.12.7.103:1234 |IPC            |
-|    | target remote 10.12.7.103:1235 |StandAlone     |
-| 3. | mon program R:/R&D/Aiden/0_bin/xiaohu-fpga-ipc/0328/wise.bin 0x80140000  |       |
-|    |mon program  R:/R&D/Aiden/0_bin/xiaohu-fpga-ipc/nuttx.mcuboot.bin 0x80040000 |    |
-| 4. |reset-and-hold|    |
-| 5. |jump *0x80040020|   |
 
 |      关联        | STA_Open                    | STA_WPA2-PSK                | STA_WPA3 SAE pmk强制使能   |   AP Mode                       |         
 |--------------|---------------------------------|-----------------------------|---------------------------|---------------------------------|
