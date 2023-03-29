@@ -1,3 +1,7 @@
+- Goke SDIO  
+![image](https://user-images.githubusercontent.com/126737324/228499834-29b9e456-98cb-418a-9a3d-30aa48d62038.png)
+
+-----------------------------------------------
 - 君正开发板上验证SDIO  
   - username: **root**<br>passwd: 空
   - echo 8 > /proc/sys/kernel/printk
