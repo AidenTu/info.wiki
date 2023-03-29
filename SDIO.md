@@ -1,5 +1,5 @@
 - 君正开发板上验证SDIO  
-  - 开发板username:root,passwd:空
+  - username: **root**<br>passwd: 空
   - echo 8 > /proc/sys/kernel/printk
   - cd /lib/modules/
   - insmod mmc_core.ko
@@ -98,3 +98,11 @@ $ sdio tx 20 1
 [   61.345198] read len : 36
 [   61.348033] no liteners
 ```
+
+- 测试evb的sdio失败  
+
+| 模块 | 转接头 | 厂家 | 结果 |
+|:---:|:---:|:---:|:---:|
+| FPGA | 有 | 君正 | $\color{green}{OK} $ |
+| EVB | 无 | Fullhan | $\color{green}{OK} $ |
+| EVB | 有 | 君正 | $\color{red}{Fail} $ |
