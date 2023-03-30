@@ -1,3 +1,6 @@
+- [Wise SDIO 讲解 by Page](https://senscomm2-my.sharepoint.com/:v:/r/personal/aiden_tu_senscomm_com/Documents/%E5%BD%95%E5%88%B6/sdio%20code%20study%20byPage.mp4?csf=1&web=1&e=OnN9bt)
+
+-----------------------------------------------
 - Goke SDIO  
 ![image](https://user-images.githubusercontent.com/126737324/228499834-29b9e456-98cb-418a-9a3d-30aa48d62038.png)
 
