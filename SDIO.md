@@ -97,7 +97,7 @@ scmsdiot41-2.ko      100% |*******************************| 15592   0:00:
 ```
 
 - wise测试sdio发包  
-```shell
+```bash
 $
 $ sdio tx 20 1
 [003654.14$ 3137] [SDIO] TEST Result Total try(1), m_buf fail(0) successful tx
