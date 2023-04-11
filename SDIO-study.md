@@ -1,4 +1,13 @@
-- 硬件图
+- USB PHY的I2C
+J8.1： GPIO23, mode 0,  E9,     I2C0_SCL
+J8.2： GPIO24, mode 0,  E10,  I2C0_SDA,  
+
+![image](https://user-images.githubusercontent.com/126737324/231093979-97f60672-f413-467d-9f4d-8d86cefffa45.png)<br>
+![image](https://user-images.githubusercontent.com/126737324/231094006-0d1a2370-cf38-43d4-a7ea-c2b04a4b63d5.png)<br>
+![image](https://user-images.githubusercontent.com/126737324/231094026-a82749c0-ed60-4782-b48a-a43259ac22e2.png)
+
+
+- sdio转接板硬件图
 ![sdio硬件图](https://user-images.githubusercontent.com/126737324/231067022-fb8585d6-1b73-40d1-a8a2-388eef6def29.jpg)
 
 
