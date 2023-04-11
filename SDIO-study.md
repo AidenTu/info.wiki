@@ -1,4 +1,5 @@
-- USB PHY的I2C
+[toc]
+# USB PHY的I2C
 J8.1： GPIO23, mode 0,  E9,     I2C0_SCL
 J8.2： GPIO24, mode 0,  E10,  I2C0_SDA,  
 
@@ -7,20 +8,20 @@ J8.2： GPIO24, mode 0,  E10,  I2C0_SDA,
 ![image](https://user-images.githubusercontent.com/126737324/231094026-a82749c0-ed60-4782-b48a-a43259ac22e2.png)
 
 
-- sdio转接板硬件图
+# sdio转接板硬件图
 ![sdio硬件图](https://user-images.githubusercontent.com/126737324/231067022-fb8585d6-1b73-40d1-a8a2-388eef6def29.jpg)
 
 
-- SDIO 讲解
+# SDIO 讲解
    - [WISEN端讲解 by Page](https://senscomm2-my.sharepoint.com/:v:/r/personal/aiden_tu_senscomm_com/Documents/%E5%BD%95%E5%88%B6/sdio%20code%20study%20byPage.mp4?csf=1&web=1&e=OnN9bt)
    - [Host端讲解 by Felix](https://senscomm2-my.sharepoint.com/:v:/r/personal/aiden_tu_senscomm_com/Documents/%E5%BD%95%E5%88%B6/sdio%20code%20study%20host%20by%20Felix.mp4?csf=1&web=1&e=17Jtx4)
 
 -----------------------------------------------
-- Goke SDIO  
+# Goke SDIO  
 ![image](https://user-images.githubusercontent.com/126737324/228499834-29b9e456-98cb-418a-9a3d-30aa48d62038.png)
 
 -----------------------------------------------
-- 君正开发板上验证SDIO  
+# 君正开发板上验证SDIO  
   - username: **root**<br>passwd: 空
   - echo 8 > /proc/sys/kernel/printk
   - cd /lib/modules/
