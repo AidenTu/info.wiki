@@ -1,3 +1,7 @@
+# 国科硬件文档
+[7202V330RB_B_VER.A.pdf](https://github.com/AidenTu/info/files/11206163/7202V330RB_B_VER.A.pdf)
+
+
 # USB PHY的I2C
 J8.1： GPIO23, mode 0,  E9,     I2C0_SCL
 J8.2： GPIO24, mode 0,  E10,  I2C0_SDA,  
