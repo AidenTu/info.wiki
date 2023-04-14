@@ -4,7 +4,7 @@
 | **AnyDesk**  | 899 652 765                  |                               |
 | **Username** |     Senscomm                 |     SW-Test                   |
 | **Password** |        Senscomm2021          |     Senscomm2021              |
-| **SSID**     |       HUAWEI-Test            |                               |
+| **SSID**     |       HUAWEI-Test            |    VelaOS                     |
 
 
 
