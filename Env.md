@@ -4,7 +4,7 @@
 | **AnyDesk**  | 899 652 765                  |                               |   943 989 677                ||
 | **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |scm|
 | **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1234|
-| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |startup vnc: `x11vnc &`|
+| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |startup vnc server: `x11vnc &`|
 
 
 
