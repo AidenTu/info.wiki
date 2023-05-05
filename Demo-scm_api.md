@@ -15,8 +15,6 @@ make menuconfig
 (gdb) mon program R:/R&D/Aiden/0_bin/demo/wise.bin 0x80040000
 (gdb) reset-and-hold
 (gdb) jump *0x80040020
-
-
 ```
 
 # auto run association
