@@ -12,7 +12,7 @@ make menuconfig
 ```
 /opt/nds32le-elf-mculib-v5/bin/riscv32-elf-gdb
 (gdb) target remote 10.12.7.102:1235
-(gdb) mon program R:/R&D/Aiden/0_bin/demo/wise.bin 0x80040000
+(gdb) mon program R:/R&D/Aiden/0_bin/demo/wise.mcuboot.bin 0x80040000
 (gdb) reset-and-hold
 (gdb) jump *0x80040020
 ```
