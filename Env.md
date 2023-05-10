@@ -16,3 +16,20 @@
 |              |wapi essid wlan0 VelaOS 1        | wapi essid wlan0 VelaOS 1   | wapi essid wlan0 VelaOS 1 | wapi freq wlan1 6 1             |
 |              |renew wlan0                      | renew wlan0                 | renew wlan0               | wapi psk wlan1 12345678 3       |
 |              |                                 |                             |                           | wapi essid wlan1 Jesse_VelaOs 1 |
+
+EVB assoc
+```shell
+write 0xe0d0002c 1
+write 0xF0E00008 0x00000080
+write 0xf0e00018 0x5002
+
+wpa_supplicant -iwlan0 -B -ddt
+wpa_cli -i wlan0 add_network
+wpa_cli -i wlan0 disable_network 0
+wpa_cli -i wlan0 set_network 0 key_mgmt WPA-PSK WPA-EAP
+wpa_cli -i wlan0 set_network 0 ssid "Xiaomi_7AB6"
+wpa_cli -i wlan0 set_network 0 psk "12345678"
+wpa_cli -i wlan0 set_network 0 mode 0
+wpa_cli -i wlan0 enable_network 0
+dhclient wlan0
+```
