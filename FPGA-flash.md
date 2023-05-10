@@ -36,4 +36,4 @@
 |    |mon program  R:/R&D/Aiden/0_bin/xiaohu-fpga-ipc/nuttx.mcuboot.bin 0x80040000 |    |
 | 4. |reset-and-hold|    |
 | 5. |jump *0x80040020|StandAlone   |
-     |jump *0x800000a0|IPC|
+|     |jump *0x800000a0|IPC|
