@@ -35,4 +35,5 @@
 | 3. | mon program R:/R&D/Aiden/0_bin/xiaohu-fpga-ipc/0328/wise.bin 0x80140000  |       |
 |    |mon program  R:/R&D/Aiden/0_bin/xiaohu-fpga-ipc/nuttx.mcuboot.bin 0x80040000 |    |
 | 4. |reset-and-hold|    |
-| 5. |jump *0x80040020<br>jump *0x800000a0|StandAlone<br>IPC   |
+| 5. |jump *0x80040020|StandAlone   |
+     |jump *0x800000a0|IPC|
