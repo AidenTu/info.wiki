@@ -1,3 +1,4 @@
+# Data Path
 https://github.com/Senscomm/wise/issues/341#issue-866611473  
 Call sequence in Tx path is listed as below.
 ```C
@@ -33,3 +34,5 @@ ni->ni_vap->iv_input(ni, m, &rxs, rxs.c_rssi, rxs.c_nf);
 vap->iv_input = sta_input;
 ieee80211_deliver_data(vap, ni, m);
 ```
+
+# [ROMization](https://github.com/Senscomm/wise/pull/956#issue-1252205076)
