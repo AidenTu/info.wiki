@@ -1,6 +1,6 @@
 <table>
     <tr>
-        <th colspan="3">Resp</th><th>Probe</th><th>Connection</th>
+        <th colspan="3">Repos</th><th>Probe</th><th>Connection</th>
     </tr>
     <tr>
         <td></td><td>Branch</td><td>Commit</td><td></td><td></td>
