@@ -64,7 +64,7 @@ dhclient wlan0
 | 5. |jump *0x80040020|StandAlone   |
 |     |jump *0x800000a0|IPC|
 
-# Fiber v1 CMD
+# Fiber v1 RF settings CMD
 ```shell
 write 0xe0d0002c 1
 write 0xF0E00008 0x00000080
