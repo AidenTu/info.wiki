@@ -63,3 +63,17 @@ dhclient wlan0
 | 4. |reset-and-hold|    |
 | 5. |jump *0x80040020|StandAlone   |
 |     |jump *0x800000a0|IPC|
+
+# Fiber v1 CMD
+```shell
+write 0xe0d0002c 1
+write 0xF0E00008 0x00000080
+write 0xf0e00018 0x5002
+actt rf rx_dcoc_cal 10 1 0
+actt rf tx_lo_leakage_coarse_cal 0
+write 0xf0f28030 0x00201c05
+write 0xF0E00008 0x00000080
+write 0xf0e00018 0x00005002
+write 0xf0f29000 0x00000010
+write 0xe0209310 0x00000054
+```
