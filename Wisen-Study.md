@@ -1,3 +1,25 @@
+# Open sdio debug
+```
+1.scm2020_attach()--->memcpy(ic->ic_macaddr, "\x64\xf9\x47\xf0\x01\x20", IEEE80211_ADDR_LEN);
+
+2.int sdio_vendor_pre_in(uint8_t itf, uint8_t bufidx, void *pinfo)
+{
+	int err;
+	uint16_t data_len = 0;
+	u8 dat_offset = 0;
+	u8 chan = SDPCM_CONTROL_CHANNEL;
+	struct sdio_netif_context *ctx = &sdio_netif_ctx;
+	struct device *dev = ctx->dev;
+	sdio_fifo_buffer_info_t *pfinfo = (sdio_fifo_buffer_info_t *)pinfo;
+
+	sdio_dump_data(pfinfo->ptr_lin, pfinfo->len_lin);
+#ifdef SDIO_RX_DEBUG
+	g_sdio_debug_rxidx++;
+
+
+3.#ifdef SDIO_TRX_DUMP ---> #if 1
+```
+
 # Data Path
 https://github.com/Senscomm/wise/issues/341#issue-866611473  
 Call sequence in Tx path is listed as below.
