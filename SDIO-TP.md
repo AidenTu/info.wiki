@@ -7,6 +7,16 @@
 |TCP|14.4 Mbps|10.3 Mbps|21.0 Mbps|10.1 Mbps|
 |UDP|19.7 Mbps|13.3 Mbps|22.1Mbps|27.6 Mbps|
 
+用OOB 是因为我们使用的sdvt IP有问题
+
+正常行为，应该在一个窗口期(interrupt period)内target去下拉data1，通知Host来read。
+
+出问题的时候，target回完cmd53 response后，想要下拉D1通知host来read。
+但是Host此时要发数据，D1 010101发包，与target行为冲突，导致接下来一堆错误处理。
+
+
+所以我们现在借用外部一个GPIO来当中断。host判断这个GPIO来读值。
+
 # XIP Mode
 * Host Read Poll Mode
   * Only Host Write
