@@ -1,11 +1,11 @@
-||Hi3861 TX|Hi3861 RX|SCM1612 TX|SCM1612 RX|
+||Hi3861 TX|SCM1612 TX|Hi3861 RX|SCM1612 RX|
 |:-:|:-:|:-:|:-:|:-:|
 |**AP Mode**|||||
-|TCP|15 Mbps|10.4 Mbps|||
-|UDP|20 Mbps|10.2 Mbps|||
+|TCP|15 Mbps||10.4 Mbps||
+|UDP|20 Mbps||10.2 Mbps||
 |**STA Mode**|||||
-|TCP|14.4 Mbps|10.3 Mbps|21.0 Mbps|10.1 Mbps|
-|UDP|19.7 Mbps|13.3 Mbps|22.1Mbps|27.6 Mbps|
+|TCP|14.4 Mbps|21.0 Mbps|10.3 Mbps|10.1 Mbps|
+|UDP|19.7 Mbps|22.1Mbps|13.3 Mbps|27.6 Mbps|
 
 用OOB 是因为我们使用的sdvt IP有问题
 
