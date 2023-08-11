@@ -4,7 +4,7 @@
 - Demonstrate Xiaohu's low-power capabilities.
 
 ## Directions of Demonstration
-- Show what can be achieved with different DTIM (Delivery Traffic Indication Message) values.
+- Show what can be achieved with different DTIM values.
 - Explore various sleep modes.
 
 ## Demo
