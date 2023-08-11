@@ -11,6 +11,9 @@
 
 ### DTIM Values 1/7/10
 - Use command line to switch DTIM.
+   - Light Sleep
+   - Deep Sleep
+   - Hibernation
 - Measure current.
 
 ### Different Sleep Modes
