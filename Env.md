@@ -1,10 +1,10 @@
-|              |PC1                           |  PC3                           |PC2                           | Linux PC(borrow from QRA)|Sniffer|
-|--------------|------------------------------|-------------------------------|-------------------------------|-------------------|---|
-| **IP**       | 10.12.7.101                  |  10.12.7.103                  |10.12.7.102                  |10.12.7.74|10.12.7.106|
-| **AnyDesk**  | 899 652 765                  |                               |   943 989 677                |||
-| **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |scm|iot|
-| **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1234|iot|
-| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |startup vnc server: `x11vnc &`||
+|              |PC1                           |  PC3                           |PC2                           | Linux PC(borrow from QRA)|Sniffer|QRA Win PC
+|--------------|------------------------------|-------------------------------|-------------------------------|-------------------|---|---|
+| **IP**       | 10.12.7.101                  |  10.12.7.103                  |10.12.7.102                  |10.12.7.74|10.12.7.106|10.12.7.111|
+| **AnyDesk**  | 899 652 765                  |                               |   943 989 677                ||||
+| **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |scm|iot|jason.wang|
+| **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1234|iot|qwerty|
+| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |startup vnc server: `x11vnc &`|||
 
 
 
