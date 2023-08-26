@@ -37,6 +37,7 @@ pm_pre_sleep_processing(tick);
 pm_lowpower_mode_start()
 
 pm_rram.h
+wise.lds
 ```
 
 
