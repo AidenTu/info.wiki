@@ -26,6 +26,10 @@ write 0xf0e004d8 0x58
 pmt 1 1
 ```
 
+## DTIM10
+<image width=600 src="https://github.com/AidenTu/info/assets/126737324/7fc78213-f6a3-4907-a4b9-607bc6f59394">
+
+
 ## Pic
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/a1397fe5-da5c-4111-9b3b-2a91958666b1">
 
