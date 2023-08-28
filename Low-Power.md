@@ -29,8 +29,127 @@ pmt 1 1
 ## DTIM10
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/7fc78213-f6a3-4907-a4b9-607bc6f59394">
 
+## DTIM 10 log
+```shell
+WISE 2018.02+ (Aug 25 2023 - 14:37:36 +0800)
+$
+$
+$
+lowpower_dtim10 1
+I (5591) DEMO_DTIM10:
+DTIM10 mode: ON!
+I (5592) DEMO_DTIM10: mode_onoff: ON
+duration: 1000
+I (5593) DEMO_DTIM10: Sta Hello world!
+I (5685) DEMO_DTIM10: Starting wifi sta connect!
+$ I (12322) SCM_API: AP SSID: demotest
+I (12323) SCM_API: AP BSSID: 54:f2:94:18:bf:b8
+I (12323) SCM_API: AP CH: 11
+I (12324) SCM_API: AP RSSI: -60
+I (12325) SCM_API: Status: CONNECTED
+HIBERNATION
 
-## Pic
+>>> Watcher <<<
+DTIM Parser(1) run AID(0x0000c00a), chan(2452)
+No UC/BC time wait::recv (3ms::14ms)
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No UC/BC time wait::recv (3ms::1ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(6ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(7ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(8ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(11ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(12ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(13ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(16ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(17ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(18ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(22ms)
+[PM WiFi] Full booting by consecutive bcn loss
+ACTIVE
+HIBERNATION
+
+>>> Watcher <<<
+DTIM Parser(1) run AID(0x0000c00a), chan(2452)
+No UC/BC time wait::recv (3ms::12ms)
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No UC/BC time wait::recv (3ms::1ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(6ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(7ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(8ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(11ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(12ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(13ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(16ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(17ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(18ms)
+
+>>> Watcher <<<
+DTIM Parser(0) run AID(0x0000c00a), chan(2452)
+No BCN for(22ms)
+[PM WiFi] Full booting by consecutive bcn loss
+ACTIVE
+I (44141) DEMO_DTIM10: WIFI DISCONNECT
+```
+
+
+## Hibernation Floor current
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/a1397fe5-da5c-4111-9b3b-2a91958666b1">
 
 
