@@ -1,3 +1,8 @@
+There're 2 wake up:  RX beacon wake up , and full wake up
+* RX beacon wake up : in this case, it's not belongs to hibernation mode limit, due to it won't do any flash I/O, just keep in AON ram for RX beacon
+* Fully wake up: in this case, (as the last wake up shown in your previous diagram), XH get a beacon where there's packet for XH, so XH needs to perform fully wake up, to receive packets, in this case it may send a packet leading to ~300mA, to AP (option), or just keep in ~40mA level to receive packet. This fully wake up times , in hibernation mode, cannot exceed 10 times per day,  after that, will switch to deep sleep only after exceeding this limit 
+
+
 # Hibernation Floor Current
 ## How to Wire an Ammeter
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/941a02d7-eac4-4c10-a543-ab34a3b5a826">
