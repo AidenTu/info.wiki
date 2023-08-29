@@ -5,6 +5,16 @@ There're 2 wake up:  RX beacon wake up , and full wake up
 the calculated idle time = save+restore should enough to enter the specific pm states.
 
 
+========>  
+Q: From the logs, it seems that it always first goes into deep sleep, and then, after becoming active, it enters hibernation.
+
+A: I am not so sure, but probably wifi API related thread or timer need some time to finish.
+
+When wifi gets connected, PM start entering one of the low power mode, but there is a thread or timing still running, so the next wake time at this point is closer than the hibernation requirement.
+
+If you use the normal CLI, and connect wifi first, and then run pm CLI, it always goes into the hibernation.
+
+
 # Hibernation Floor Current
 ## How to Wire an Ammeter
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/941a02d7-eac4-4c10-a543-ab34a3b5a826">
