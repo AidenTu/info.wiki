@@ -1,4 +1,4 @@
-# wise related files build and move to USB host /lib/firmware/
+# 1. wise related files build and move to USB host /lib/firmware/
 ```
 make distclean
 make scm1612bu_defconfig
@@ -13,7 +13,14 @@ iot@iot-ThinkPad-T430:/lib/firmware$ ls -l wise*
 
 ```
 
-# Check usb mount
+# 2. usb host build
+```
+aiden.tu@sw-build-01:~/Working/xiaohu/xiaohu-ax$ cp configs/cfg_usb.mk cfg.mk
+aiden.tu@sw-build-01:~/Working/xiaohu/xiaohu-ax$ make
+```
+
+
+# 3. Check host usb mount
 ```
 iot@iot-ThinkPad-T430:~/aiden/xiaohu-ax$ lsusb
 Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
@@ -28,7 +35,7 @@ Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 
 ```
 
-# Install wpa_supplicat
+# 4. Install wpa_supplicat
 ```
 sudo apt-get install libssl-dev
 sudo apt install libdbus-1-dev dbus-x11
@@ -39,7 +46,7 @@ make
 make install
 ```
 
-# Get wifi interface
+# 5. Get wifi interface
 ```
 iot@iot-ThinkPad-T430:~/aiden$ iwconfig
 lo        no wireless extensions.
@@ -60,7 +67,7 @@ sudo rfkill unblock all
 sudo ifconfig wlx64f947f00120 up
 ```
 
-# config wpa_supplicant
+# 6. config wpa_supplicant
 ```
 vi wpa_supplicant.conf
 ctrl_interface=/run/wpa_supplicant
@@ -79,7 +86,7 @@ rmmod sncmfmac
 rmmod cfg80211
 ```
 
-# Connect to wifi
+# 7. Connect to wifi
 ```
 sudo killall wpa_supplicant
 sudo /home/iot/aiden/wpa_supplicant-2.10/wpa_supplicant/wpa_supplicant -iwlx64f947f00120 -c/home/iot/aiden/wpa_supplicant.conf  -g/var/run/wpa_supplicant-global -ddt -B
