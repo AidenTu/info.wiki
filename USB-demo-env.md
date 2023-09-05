@@ -69,4 +69,48 @@ rmmod cfg80211
 sudo killall wpa_supplicant
 sudo /home/iot/aiden/wpa_supplicant-2.10/wpa_supplicant/wpa_supplicant -iwlx64f947f00120 -c/home/iot/aiden/wpa_supplicant.conf  -g/var/run/wpa_supplicant-global -ddt -B
 sudo dhclient wlx64f947f00120
+
+iot@iot-ThinkPad-T430:~/aiden/xiaohu-ax$ ifconfig
+enp0s25: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.12.7.76  netmask 255.255.255.0  broadcast 10.12.7.255
+        inet6 fde1:45bd:8ca5:0:837a:ecfd:29ef:7c3e  prefixlen 64  scopeid 0x0<global>
+        inet6 fde1:45bd:8ca5:0:6b4a:717:de96:cf00  prefixlen 64  scopeid 0x0<global>
+        inet6 fe80::4e85:50cb:e58e:a335  prefixlen 64  scopeid 0x20<link>
+        inet6 fde1:45bd:8ca5:0:723a:bb4e:111c:514c  prefixlen 64  scopeid 0x0<global>
+        inet6 fde1:45bd:8ca5::df7  prefixlen 128  scopeid 0x0<global>
+        ether 28:d2:44:19:70:86  txqueuelen 1000  (Ethernet)
+        RX packets 974430  bytes 414340942 (414.3 MB)
+        RX errors 0  dropped 24690  overruns 0  frame 0
+        TX packets 110841  bytes 11442719 (11.4 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+        device interrupt 20  memory 0xf2500000-f2520000
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 6352  bytes 838038 (838.0 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 6352  bytes 838038 (838.0 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlp3s0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether 7c:e9:d3:ef:38:05  txqueuelen 1000  (Ethernet)
+        RX packets 8915  bytes 1189470 (1.1 MB)
+        RX errors 0  dropped 106  overruns 0  frame 0
+        TX packets 7634  bytes 951366 (951.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+wlp3s0:avahi: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 169.254.7.86  netmask 255.255.0.0  broadcast 169.254.255.255
+        ether 7c:e9:d3:ef:38:05  txqueuelen 1000  (Ethernet)
+
+wlx64f947f00120: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.223  netmask 255.255.255.0  broadcast 192.168.1.255
+        ether 64:f9:47:f0:01:20  txqueuelen 1000  (Ethernet)
+        RX packets 78  bytes 27136 (27.1 KB)
+        RX errors 0  dropped 57  overruns 0  frame 0
+        TX packets 10  bytes 2085 (2.0 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
 ```
