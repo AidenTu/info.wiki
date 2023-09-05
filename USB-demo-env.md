@@ -1,3 +1,18 @@
+# wise related files build and move to USB host /lib/firmware/
+```
+make distclean
+make scm1612bu_defconfig
+make menuconfig
+make -j50
+
+iot@iot-ThinkPad-T430:/lib/firmware$ ls -l wise*
+-rw-r--r-- 1 root root 32384 9月   5 16:11 wise.bin
+-rw-r--r-- 1 root root 37096 9月   5 16:11 wise.data
+-rw-r--r-- 1 root root 16248 9月   5 16:11 wise.etext
+-rw-r--r-- 1 root root 51988 9月   5 16:11 wise.text
+
+```
+
 # Check usb mount
 ```
 iot@iot-ThinkPad-T430:~/aiden/xiaohu-ax$ lsusb
