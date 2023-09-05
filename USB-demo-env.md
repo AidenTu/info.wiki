@@ -8,3 +8,9 @@ cd wpa_supplicant
 make
 make install
 ```
+
+```
+iwconfig
+sudo rfkill unblock all
+sudo ifconfig wlx64f947f00120 up
+```
