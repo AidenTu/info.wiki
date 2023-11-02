@@ -212,4 +212,19 @@ make menuconfig
    SDK: Disable
 ```
 
+# DTIM golden sample
+1.good die(底电筛选40uA,软体再降压，达到35uA。)  
+2.0.8mil bonding线(bonding线细，电阻高。0.8 bond线，电阻下降，dcdc变高。 这样dcdc  能到78%)  
+3.BAT54的肖特基二极管  
+
+ deep sleep    
+ 	只留下memory的供电源    digit ldo   memory ldo   3个电流源
+ 	东西(register value恢复)都存在memory--》backup restore，
+ 	10ms就醒来
+
+ hibernation   
+ 	电源全关，只留下aon。      memory只留下32k
+ 	backup restore，东西存在flash。
+ 	第一次会耗时。中间都在等beacon，软件没有做什么。只是rf/mac/phy收beacon
+ 	单纯醒来。没有fully awake
 
