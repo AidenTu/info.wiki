@@ -21,6 +21,8 @@ If you use the normal CLI, and connect wifi first, and then run pm CLI, it alway
 
 ## How to Wire for Measuring Current on an EVB
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/96f2b877-ad67-460f-86c0-2a84c71f4bd0">
+<image width=600 src="https://github.com/AidenTu/info/assets/126737324/869840c7-26d3-4991-bd8f-67a21e9b68ec">
+
 
 ## Waking Up by Pulling GPIO6 High After Entering Sleep Mode
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/0ca80f27-eddb-4d2b-9600-04efce22cdcc">
