@@ -6,7 +6,7 @@
 | **AnyDesk**  | 899 652 765                  |                               |   943 989 677                |||||
 | **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |da|iot|jason.wang|robbiejin|
 | **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1|iot|qwerty|1|
-| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |./start_sniffer_felix.sh 1||||
+| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |sudo cp .Xauthority /root/<br>./start_sniffer_felix.sh 1||||
 
 
 
