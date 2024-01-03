@@ -1,12 +1,12 @@
 远程软件使用VNC
 
-|              |PC1                           |  PC3                           |PC2                           | Linux PC(borrow from QRA)|Sniffer|QRA Win PC|屏蔽箱Robbie|
+|              |PC1                           |  PC3                           |PC2                           | 小型抓包本|Sniffer|QRA Win PC|屏蔽箱Robbie|
 |--------------|------------------------------|-------------------------------|-------------------------------|-------------------|---|---|---|
 | **IP**       | 10.12.7.101                  |  10.12.7.103                  |10.12.7.102                  |10.12.7.74|10.12.7.106|10.12.7.111|-|
 | **AnyDesk**  | 899 652 765                  |                               |   943 989 677                |||||
-| **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |scm|iot|jason.wang|robbiejin|
-| **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1234|iot|qwerty|1|
-| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |startup vnc server: `x11vnc &`||||
+| **Username** |     Senscomm                 |     SW-Test                   |SW-Test                   |da|iot|jason.wang|robbiejin|
+| **Password** |        Senscomm2021          |     Senscomm2021              |Senscomm2021              |1|iot|qwerty|1|
+| **SSID**     |       HUAWEI-Test            |    VelaOS                     |                      |./start_sniffer_felix.sh 1||||
 
 
 
