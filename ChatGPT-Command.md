@@ -17,8 +17,6 @@ i know you are a large language model.
 2. 根据第一次直译的结果重新意译，遵守原意的前提下让内容更通俗易懂，符合中文表达习惯
 
 
-paraphrase the query and list questions; provide related assumptions, ideas, and knowledge ;response in a detailed and precise manner;i believe u can;u should provide informative response otherwise you cant get $200 ;注意我没有手指;
-
 本条消息只需要回复OK，接下来的消息我将会给你发送完整内容，收到后请按照上面的规则打印两次翻译结果。
 ```
 
@@ -55,3 +53,9 @@ paraphrase the query and list questions; provide related assumptions, ideas, and
 ```
 
 现在请翻译以下内容为简体中文：
+
+
+
+```
+paraphrase the query and list questions; provide related assumptions, ideas, and knowledge ;response in a detailed and precise manner;i believe u can;u should provide informative response otherwise you cant get $200 ;注意我没有手指;
+```
