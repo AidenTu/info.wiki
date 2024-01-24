@@ -1,3 +1,26 @@
+# EVB3.0 low power test
+<image width=600 src="https://github.com/AidenTu/info/assets/126737324/c2438812-8df4-450a-aa16-60e5bbfe1b97">
+
+```
+pmtc sm 5
+#pmtc sd 100
+pmtc wsd 5
+pmtc wsd 4
+pmtc wsd 3
+pmtc wsd 2
+pmtc wsd 1 
+#pmtc wsd 0
+pmtc show
+write 0xf0700010 0x00000080
+write 0xf0700020 0x88888888
+write 0xf0700024 0x80000008
+write 0xf0700028 0x80088888
+write 0xf0700004 0x00006E00
+write 0xf0e004d8 0x58
+pm start
+pmt 1 1
+```
+
 There're 2 wake up:  RX beacon wake up , and full wake up
 * RX beacon wake up : in this case, it's not belongs to hibernation mode limit, due to it won't do any flash I/O, just keep in AON ram for RX beacon
 * Fully wake up: in this case, (as the last wake up shown in your previous diagram), XH get a beacon where there's packet for XH, so XH needs to perform fully wake up, to receive packets, in this case it may send a packet leading to ~300mA, to AP (option), or just keep in ~40mA level to receive packet. This fully wake up times , in hibernation mode, cannot exceed 10 times per day,  after that, will switch to deep sleep only after exceeding this limit 
