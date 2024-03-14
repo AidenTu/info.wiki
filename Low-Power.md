@@ -1,3 +1,6 @@
+# EVB3.1 跳帽
+<image width=600 src="https://github.com/AidenTu/info/assets/126737324/c68cd5c6-0f23-4bf8-8197-40f3f9ead660">
+
 # EVB3.0 low power test
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/c2438812-8df4-450a-aa16-60e5bbfe1b97">
 
