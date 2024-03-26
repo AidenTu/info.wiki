@@ -1,3 +1,23 @@
+# LowPower CLI from v1.2.1
+```shell
+wifi reg_evt_cb
+wifi sta_start
+wifi sta_cfg ce-ayla 0 0 00:00:00:00:00:00 0 0
+wifi sta_connect
+wifi dhcp_start
+watcher set ignore_bcmc 1 
+watcher set bcnloss 0
+watcher set ignore_uc 1
+watcher log 1
+watcher on 1
+dhclient -k wlan0
+wifi sta_set_ps 1
+pm reg_cb
+pm enable
+```
+
+------
+
 # EVB3.1 跳帽
 <image width=600 src="https://github.com/AidenTu/info/assets/126737324/c68cd5c6-0f23-4bf8-8197-40f3f9ead660">
 
